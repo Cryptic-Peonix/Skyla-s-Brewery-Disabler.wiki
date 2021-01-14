@@ -1,4 +1,4 @@
-# I tried to make the config file as simple to understand as possible, but if you are having troubles, fear not! This page should help resolve your issues :D!
+# NOTE: This represents the config of the latest plugin version (currently v1.3a). You may be missing lines/features if you are on an older plugin version.
 
 ## The reload message
 This is the text that pops up in chat after the plugin has reloaded.
