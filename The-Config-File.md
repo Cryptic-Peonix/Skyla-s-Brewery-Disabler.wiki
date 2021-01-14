@@ -50,7 +50,7 @@
  - A boolean that enables/disables lingering potion usage in dispensers (must be true/false)
  - Default: true
 ### deny-use-messages
-- A list of strings that randomly display when you try and use a splash potion (You can add as many as you want!)
+- A list of strings that randomly display when you try and use a lingering potion (You can add as many as you want!)
 - Format:
  - "- [your text here]"
 - Defaults:
@@ -62,4 +62,24 @@
 - Note: this parameter can only be one message (unlike the deny use messages)
 
 ## Drinkable potion options
-###
+### enabled
+- A boolean that enables/disableds potion drinking (must be true/false)
+- Default: false
+### delete-item
+ - A boolean that decides whether delete the item after attempted use (must be true/false)
+ - Default: false
+### deny-drink-messages
+- A list of strings that randomly display when you try and drink a potion (You can add as many as you want!)
+- Format:
+ - "- [your text here]"
+- Defaults:
+ - "You try a sip of the potion but it tastes horrendous!"
+ - "You check the label of the potion and see it expired 30 years ago!"
+### item-deletion-message
+- The message that displays if the item is deleted on attempted use
+- Default: "You smash the bottles to the ground, destroying them in the process..."
+- Note: this parameter can only be one message (unlike the deny use messages)
+### types-to-disable
+- This value has potion effects that you can individually enable/disable
+- Set the value to true to disable the potion and to false to enable it
+- Default: All true (disabled)
