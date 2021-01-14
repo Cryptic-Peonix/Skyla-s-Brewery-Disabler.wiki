@@ -34,3 +34,4 @@
 - Defaults:
  - "Splash potions are disabled!"
  - "You can't do that!"
+###
