@@ -1,5 +1,3 @@
-# Commands
-
 ## Reload Command
 ### /sbd reload
 Reloads the plugin's config
