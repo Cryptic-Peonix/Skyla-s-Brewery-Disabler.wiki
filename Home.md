@@ -1,4 +1,4 @@
-Welcome to the Skyla-s-Brewery-Disabler wiki!
+Welcome to the Skyla's Brewing Disabler wiki!
 
 Visit the config to see information about the config.yml
 
