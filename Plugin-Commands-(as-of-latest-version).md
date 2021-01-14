@@ -29,4 +29,4 @@ Toggles item deletion after attempted splash throw on/off
 ### /linger-potions can-use-dispensers [true/false]
 Toggles the ability for lingering potions to be used in dispensers on/off
 
-#NOTE: SOME OF THESE COMMANDS MAY BE OUTDATED IF YOU ARE USING A VERSION OLDER THAN THE LATEST
+# NOTE: SOME OF THESE COMMANDS MAY BE OUTDATED IF YOU ARE USING A VERSION OLDER THAN THE LATEST
