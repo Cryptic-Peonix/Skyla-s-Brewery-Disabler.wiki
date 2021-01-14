@@ -30,7 +30,7 @@
 ### deny-use-messages
 - A list of strings that randomly display when you try and use a splash potion (You can add as many as you want!)
 - Format:
- - - "your text here"
+ - "- [your text here]"
 - Defaults:
  - "Splash potions are disabled!"
  - "You can't do that!"
