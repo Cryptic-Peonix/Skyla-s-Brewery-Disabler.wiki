@@ -1,1 +1,1 @@
-# Config.yml
+## I tried to make the config file as simple to understand as possible, but if you are having troubles, fear not! This page should help resolve your issues :D
