@@ -28,5 +28,9 @@
  - Set this to false if you want your players to cure zombie villagers
  - Default: false
 ### deny-use-messages
-- A list of strings that randomly display when you try and use a splash potion
-- You can add as many as you want!
+- A list of strings that randomly display when you try and use a splash potion (You can add as many as you want!)
+- Format:
+ - - "your text here"
+- Defaults:
+ - "Splash potions are disabled!"
+ - "You can't do that!"
