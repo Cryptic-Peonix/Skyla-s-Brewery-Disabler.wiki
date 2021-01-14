@@ -30,3 +30,4 @@ Toggles item deletion after attempted splash throw on/off
 Toggles the ability for lingering potions to be used in dispensers on/off
 
 # NOTE: SOME OF THESE COMMANDS MAY BE OUTDATED IF YOU ARE USING A VERSION OLDER THAN THE LATEST
+# NOTE 2: ALL OF THESE COMMANDS JUST REQUIRE OP TO USE
