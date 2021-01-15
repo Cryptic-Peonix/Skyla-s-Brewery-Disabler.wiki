@@ -1,10 +1,16 @@
-# NOTE: This represents the config of the latest plugin version (currently v1.3b). You may be missing lines/features if you are on an older plugin version.
+# NOTE: This represents the config of the latest plugin version (currently v1.4a). You may be missing lines/features if you are on an older plugin version.
 
 ## The reload message
 ### reload-message
  - This is the text that pops up in chat after the plugin has reloaded.
  - The parameter "reload-message" accepts a string with mc color codes (&a&l)
  - Default: "&a&lReloaded Skyla's Potion Disabler!"
+
+## Version string
+### config-version
+- A String that states the current config version
+- Will receive an update every time something is added to the config
+- Current: "1.4"
 
 ## Brewing options
 ### enabled
