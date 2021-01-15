@@ -1,4 +1,4 @@
-# NOTE: This represents the config of the latest plugin version (currently v1.4a). You may be missing lines/features if you are on an older plugin version.
+# NOTE: This represents the config of the latest plugin version (currently v1.4b). You may be missing lines/features if you are on an older plugin version.
 
 ## The reload message
 ### reload-message
